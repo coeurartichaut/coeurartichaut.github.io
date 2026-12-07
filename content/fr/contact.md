@@ -26,7 +26,7 @@ Je vous répondrai avec attention, dans les meilleurs délais.
 ### Comment se passe la prise de rendez‑vous ?
 
 1. **Vous m’écrivez** par SMS ou par e‑mail, en quelques mots : ce qui vous amène, le lieu souhaité et vos disponibilités.
-2. **Je vous réponds dans les meilleurs délais** pour vous proposer un créneau, du lundi au vendredi, entre 7 h et 21 h.
+2. **Je vous réponds dans les meilleurs délais** pour vous proposer un créneau : lundi de 15 h 30 à 19 h, mardi de 7 h à 10 h 30, mercredi de 11 h à 13 h 30 et de 16 h 30 à 19 h, vendredi de 15 h à 19 h.
 3. **La première séance** est un temps d’échange pour faire connaissance, comprendre vos besoins et poser ensemble le cadre de l’accompagnement.
 
 Aucun talent artistique n’est nécessaire.

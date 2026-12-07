@@ -67,7 +67,7 @@ Avant la première séance, je vous indique ce qui sera utile. Prévoyez aussi u
 - Règlement **avant la séance**, par virement ou par Wero.
 - Une facture vous est remise sur demande : certaines mutuelles prennent en charge l’art‑thérapie, voir [art‑thérapie et mutuelles](/art-therapie-remboursement-mutuelle/).
 
-Les séances ont lieu du lundi au vendredi, entre 7 h et 21 h.
+Les séances ont lieu le lundi de 15 h 30 à 19 h, mardi de 7 h à 10 h 30, mercredi de 11 h à 13 h 30 et de 16 h 30 à 19 h, vendredi de 15 h à 19 h.
 
 ---
 

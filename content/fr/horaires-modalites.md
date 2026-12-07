@@ -1,11 +1,18 @@
 ---
 title: "Horaires & modalités des séances d’art‑thérapie"
-description: "Disponible du lundi au vendredi de 7h à 21h. Séances au cabinet ou à domicile à Saint-Maximin, en extérieur ou en visio. Paiement en espèces, par Wero ou par virement bancaire."
+description: "Séances le lundi, mardi, mercredi et vendredi (matin, midi ou fin de journée). Séances au cabinet ou à domicile à Saint-Maximin, en extérieur ou en visio. Paiement en espèces, par Wero ou par virement bancaire."
 ---
 
 ## Horaires
 
-Les séances d’art‑thérapie sont proposées du **lundi au vendredi, de 7h à 21h**, afin que chacun puisse trouver un créneau adapté à son rythme et à ses contraintes.
+Les séances d’art‑thérapie sont proposées sur ces créneaux :
+
+- **Lundi** : 15 h 30 – 19 h
+- **Mardi** : 7 h – 10 h 30
+- **Mercredi** : 11 h – 13 h 30 et 16 h 30 – 19 h
+- **Vendredi** : 15 h – 19 h
+
+Tôt le matin, à l’heure du déjeuner ou en fin de journée : de quoi trouver un créneau adapté à votre rythme et à vos contraintes.
 
 Pour les séances individuelles et en duo, le **samedi** est possible **sur demande**, selon les disponibilités.
 

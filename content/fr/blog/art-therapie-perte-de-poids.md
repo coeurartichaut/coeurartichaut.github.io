@@ -94,7 +94,7 @@ Pour aller plus loin entre les séances, mon livre [*21 outils pour apaiser une 
 Vous habitez trop loin ? Votre emploi du temps ne vous permet pas de vous déplacer ? Ou vous préférez simplement créer depuis chez vous ? La visio est faite pour ça.
 
 - **Partout en France**, sans trajet : il suffit d’un écran, d’un endroit calme et de quelques feuilles.
-- **Des créneaux souples**, du lundi au vendredi, de 7 h à 21 h, y compris sur la pause déjeuner.
+- **Des créneaux variés** : tôt le mardi matin, à l’heure du déjeuner le mercredi, ou en fin de journée le lundi, le mercredi et le vendredi.
 - **La même attention et la même méthode** qu’au cabinet.
 - **En toute confidentialité** : ce qui se dit et se crée en séance reste entre nous.
 
